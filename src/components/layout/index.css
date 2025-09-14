@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+.navbar-container {
+    height: 4rem;
+    text-align: left;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    @apply w-full bg-blue-100 text-center shadow-xs flex justify-between items-center;
+}
+
+.navbar-title {
+    @apply font-bold text-xl;
+}

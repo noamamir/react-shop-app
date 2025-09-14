@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+.add-button {
+    /* padding-top: 1rem; */
+    height: 2.5rem;
+    width: 1rem;
+    align-self: anchor-center;
+    color: black;
+    margin-left: 1rem;
+
+}
